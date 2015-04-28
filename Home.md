@@ -16,10 +16,10 @@ In order to make an API call you need three things:
 ## Example of an API call 
 
 `HTTPCommunication http = new HTTPCommunication(Endpoints.getDevicetypes(), new OnDone() {`
-      `@Override`
-      `public void onHttpResponse(String data) {`
-            `txt_myJson.setText(data);`
-      `}`
+`      @Override`
+`      public void onHttpResponse(String data) {`
+`           txt_myJson.setText(data);`
+`      }`
 `});`
 `http.execute();`
 
