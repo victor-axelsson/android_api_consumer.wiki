@@ -55,10 +55,10 @@ Becomes:
 
 # Assumptions
 In order to use networking internet permission have been added in the manifest
-´´´
+```
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-´´´
+```
 Screen orientation have been set to portrait in the manifest
 ```
 android:screenOrientation="portrait"
