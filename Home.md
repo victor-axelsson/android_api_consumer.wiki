@@ -14,6 +14,8 @@ In order to make an API call you need three things:
 * OnDone - It's just an interface callback that will get your data when the network activities are done. 
 
 ## Example of an API call 
+
+Get device types:
 ```
 HTTPCommunication http = new HTTPCommunication(Endpoints.getDevicetypes(), new OnDone() {
       @Override
@@ -22,6 +24,16 @@ HTTPCommunication http = new HTTPCommunication(Endpoints.getDevicetypes(), new O
       }
 });
 http.execute();
+```
+Set some flag on a device: 
+```
+HTTPCommunication http2 = new HTTPCommunication(Endpoints.setFlags("[myDeviceId]", "{\"power_off\":\"0\"}"), new OnDone() {
+     @Override
+     public void onHttpResponse(String data) {
+           String myData = data;
+     } 
+});
+http2.execute();
 ```
 
 # Data format
