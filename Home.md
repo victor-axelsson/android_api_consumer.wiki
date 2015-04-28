@@ -63,5 +63,3 @@ Screen orientation have been set to portrait in the manifest
 ```
 android:screenOrientation="portrait"
 ```
-
-
