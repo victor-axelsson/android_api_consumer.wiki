@@ -63,3 +63,12 @@ Screen orientation have been set to portrait in the manifest
 ```
 android:screenOrientation="portrait"
 ```
+# Debugging
+A good place to start debugging is in the HTTPCommunication class. Start by placing a breakpoint in the `doInBackground`. Follow along to see any status codes and what the variable `responseString` is. This should provide you with a good indication on what might be wrong. 
+
+Checklist: 
+* Check Internet connectivity
+* Check correct credentials in the Credentials.java file
+* if post: make sure the posted data is in correct format
+* Make sure that the posted data conforms to the definied datamodels definied in Binocular cloud 
+* Start with an enpoint that doesn't require any parameters (like `getAllUserDevices()`) and see if you can get any data
