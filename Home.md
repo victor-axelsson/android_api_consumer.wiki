@@ -31,9 +31,9 @@ Also:
 
 Don't forget to escape special characters in the string: 
 
-`{`
-   `"power_off":"0"}`
-`}`
+{
+   "power_off":"0"
+}
 
 Becomes: 
 `String myJsonData = "{\"power_off\":\"0\"}"; `
